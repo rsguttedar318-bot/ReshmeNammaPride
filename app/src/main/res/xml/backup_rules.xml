@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="database" path="sericulture_database" />
+    <include domain="file" path="batch_images" />
+    <include domain="file" path="climate_images" />
+    <include domain="file" path="harvest_images" />
+</full-backup-content>
